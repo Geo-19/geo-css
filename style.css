@@ -1,0 +1,337 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.5;
+}
+
+/* HEADER */
+
+.header {
+    background-color: #1F2937;
+    padding: 20px 10%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #E5E7EB;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* HERO SECTION - PUT IT HERE */
+
+.hero {
+    background-color: #1F2937;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #E5E7EB;
+    margin-bottom: 20px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #3882F6;
+    color: white;
+    padding: 8px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* INFORMATION SECTION */
+
+.information {
+    background-color: white;
+    padding: 50px 10% 100px;
+    text-align: center;
+}
+
+.information h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-bottom: 50px;
+}
+
+.information-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.information-card {
+    width: 170px;
+    text-align: center;
+}
+
+.card-image {
+    width: 170px;
+    height: 170px;
+    border: 4px solid #3882F6;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.information-card p {
+    font-size: 16px;
+    color: #4B5563;
+}
+
+/* QUOTE SECTION */
+
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 100px 15%;
+}
+
+.quote-section blockquote {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    color: #1F2937;
+    line-height: 1.3;
+}
+
+.quote-author {
+    font-size: 22px;
+    font-weight: 900;
+    color: #1F2937;
+    text-align: right;
+    margin-top: 20px;
+}
+
+/* CALL TO ACTION SECTION */
+
+.cta-section {
+    padding: 100px 10%;
+}
+
+.cta-box {
+    background-color: #3882F6;
+    padding: 50px 80px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.cta-text h2 {
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.cta-text p {
+    color: #E5E7EB;
+    font-size: 16px;
+}
+
+.cta-button {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 8px 30px;
+    white-space: nowrap;
+}
+
+.cta-button:hover {
+    background-color: white;
+    color: #3882F6;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 30px 10%;
+    font-size: 16px;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* TABLETS AND SMALLER SCREENS */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .information-container {
+        gap: 30px;
+    }
+
+    .quote-section {
+        padding: 60px 8%;
+    }
+
+    .quote-section blockquote {
+        font-size: 26px;
+    }
+
+    .cta-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 25px;
+    }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .information h2 {
+        font-size: 28px;
+    }
+
+    .information-card {
+        width: 140px;
+    }
+
+    .card-image {
+        width: 140px;
+        height: 140px;
+    }
+
+    .quote-section blockquote {
+        font-size: 22px;
+    }
+
+    .cta-section {
+        padding: 50px 6%;
+    }
+}
+
+/* ACCESSIBILITY IMPROVEMENTS */
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    background-color: white;
+    color: #1F2937;
+    padding: 10px 15px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+a:focus-visible {
+    outline: 3px solid #F59E0B;
+    outline-offset: 4px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
